@@ -189,7 +189,7 @@ Design notes:
 Results are in **[`outputs/answers.md`](outputs/answers.md)**. Each section shows the query text, the result table and its caveats.
 
 **Walkthrough video and slides**
-- **Video:** [`docs/walkthrough/heuro_walkthrough.mp4`](docs/walkthrough/heuro_walkthrough.mp4) (3:16, narrated and captioned). The timed script is [`docs/walkthrough/script.md`](docs/walkthrough/script.md).
+- **Video:** [`docs/walkthrough/heuro_walkthrough.mp4`](docs/walkthrough/heuro_walkthrough.mp4) (3:16, narrated and captioned).
 - **Slides:** [`docs/screenshots/`](docs/screenshots/): pipeline, sources, test run, normalization, provenance, data model, ontology, then one slide per question (Q1–Q6). Every number on them comes from the same queries as the answers.
 - **Diagrams:** [`docs/diagrams/`](docs/diagrams/): the pipeline, the data model (from `sql/00_schema.sql`), the ontology (from `heuro.ttl`) and the knowledge graph around parcel 798 (from the database). Each is a high-resolution `.png`.
 
