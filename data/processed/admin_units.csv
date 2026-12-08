@@ -1,0 +1,6 @@
+level,code,name,name_hi,parent_code,source_id,code_confidence,code_source_id,census_area_ha,centroid_lat,centroid_lon,gram_panchayat,block,note
+state,09,Uttar Pradesh,उत्तर प्रदेश,,SRC_BRIEF,asserted_by_brief,,,,,,,
+district,138,Meerut,मेरठ,09,SRC_BHULEKH_798,verified,SRC_GEODASHBOARD,,,,,,
+tehsil,00732,Sardhana,सरधना,138,SRC_BHULEKH_798,verified,SRC_GEODASHBOARD,,,,,,
+village,118661,Mataur,मटौर,00732,SRC_BHULEKH_798,verified,SRC_GEODASHBOARD,489.94,29.137756,77.71622,Mataur,Daurala,
+village,118656,Nangli Majra Mataur,नंगली मजरा मटौर,00732,SRC_BHULEKH_KHATA155,verified,SRC_GEODASHBOARD,,,,,,distinct village with a similar name; never matched to Mataur by name

@@ -1,0 +1,11 @@
+{
+  "url": "https://upbhunaksha.gov.in/bhunakshaserver/MapInfo/getPlotByPlotNo",
+  "access_utc": "2026-12-07T16:17:51Z",
+  "sha256": "f4fbe15473165cd9093457d71b85c1fe87566724bc25314d530a047c718d859b",
+  "bytes": 156,
+  "method": "Manual, in a web browser: the portal's own HTTP POST form state=&giscode=13800732118661&plotno=800",
+  "crs": "EPSG:32644 (WGS 84 / UTM zone 44N; the CRS used by the portal's own WMS requests)",
+  "response_utc": "2026-12-07T16:17:39Z",
+  "tls_note": "Site certificate expired 2026-12-01 05:50 UTC; the connection could not be authenticated by TLS.",
+  "cross_check": "Plot Info panel for 798 read 'Khata No: 00155 Plot No: 798 Area : 0.025000 Hectare' (see screenshot_118661_798_plotinfo.jpg), matching Bhulekh."
+}

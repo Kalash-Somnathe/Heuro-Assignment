@@ -1,0 +1,5 @@
+entity_table,entity_id,field,source_id,original_value,normalized_value,rule_id,confidence
+satellite_observation,MODIS_NDVI_A2026257,ndvi,SRC_MODIS_ORNL,7053,0.7053,R-SCALE(0.0001)+R-FILL,verified
+satellite_observation,MODIS_NDVI_A2026273,ndvi,SRC_MODIS_ORNL,7171,0.7171,R-SCALE(0.0001)+R-FILL,verified
+satellite_observation,MODIS_NDVI_A2026289,ndvi,SRC_MODIS_ORNL,6430,0.643,R-SCALE(0.0001)+R-FILL,verified
+satellite_observation,MODIS_NDVI_A2026305,ndvi,SRC_MODIS_ORNL,5342,0.5342,R-SCALE(0.0001)+R-FILL,verified

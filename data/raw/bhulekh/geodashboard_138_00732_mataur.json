@@ -1,0 +1,26 @@
+{
+  "_provenance": {
+    "source_url": "https://upbhulekh.gov.in/GeoDashboard/public_report?distCode=138&tehsilCode=00732",
+    "captured_utc": "2026-12-07T15:52:13Z",
+    "method": "Manual capture in a web browser; page opened at the URL given in the brief; selected dropdown option texts/values and the table rows matching मटौर/118661 read with JavaScript and copied verbatim (whitespace in cells shown as ' | ')."
+  },
+  "selected_dropdowns": [
+    {
+      "name": "state",
+      "selected": "Uttar Pradesh=0"
+    },
+    {
+      "name": "districtDash",
+      "selected": "Meerut (मेरठ)=138"
+    },
+    {
+      "name": "tehsilDash",
+      "selected": "Sardhana (सरधना)=00732"
+    }
+  ],
+  "table_header": "S.No. | District | Tehsil | Village | Village | Code | Revenue | Village | Village | Khatauni | Scannable | Village | Scanned | Village | Verified | Village | Linked | Village | (Bhunaksha) | Geo | Reference | Village | Remaining | Village | Scannable | Mapsheet | Scanned | Mapsheet | Verified | Mapsheet | Linked | Mapsheet | (Bhunaksha) | Geo | Reference | Mapsheet | Remaining | Mapsheet",
+  "matching_rows": [
+    "69 | Meerut | Sardhana | नंगली | मजरा | मटौर | 118656 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 0",
+    "96 | Meerut | Sardhana | मटौर | 118661 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 0"
+  ]
+}

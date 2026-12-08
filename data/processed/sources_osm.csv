@@ -1,0 +1,2 @@
+source_id,name,url,access_utc,raw_path,sha256,method,note
+SRC_OSM,OpenStreetMap via Overpass API (5 km radius),https://overpass-api.de/api/interpreter,2026-12-07T15:42:06Z,data/raw/osm/overpass_mataur_5km.json,bc7afdf06d5152989b20c0b320c79d218eddb165657332548be61b5c0024944b,HTTP POST Overpass QL,"© OpenStreetMap contributors, ODbL"

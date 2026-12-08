@@ -1,0 +1,13 @@
+{
+  "url": "https://modis.ornl.gov/rst/api/v1/MOD13Q1/subset?latitude=29.137756&longitude=77.71622&band=250m_16_days_NDVI&startDate=A2026257&endDate=A2026305&kmAboveBelow=0&kmLeftRight=0",
+  "access_utc": "2026-12-07T15:41:05Z",
+  "sha256": "d03a598dbaa61b5581d4af51dd162b853f4598f225b9e4fe7870e7d8676169de",
+  "bytes": 1046,
+  "method": "HTTP GET ORNL DAAC MODIS web service",
+  "composites_requested": [
+    "A2026257",
+    "A2026273",
+    "A2026289",
+    "A2026305"
+  ]
+}

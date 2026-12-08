@@ -1,0 +1,12 @@
+entity_table,entity_id,field,source_id,original_value,normalized_value,rule_id,confidence
+infrastructure,Settlement_Daurala,geometry,SRC_OSM,1 OSM elements,Point,R-DUP,verified
+infrastructure,RailwayStation_Daurala,geometry,SRC_OSM,1 OSM elements,Point,R-DUP,verified
+infrastructure,Road_NH_334,ref,SRC_OSM,NH334,NH-334,R-HWY,verified
+infrastructure,Road_NH_334,alias,SRC_BRIEF,NH-58 / NH-334,NH-58 -> NH-334,R-HWY-ALIAS,asserted_by_brief
+infrastructure,Road_NH_334,geometry,SRC_OSM,7 OSM elements,MultiLineString,R-DUP,verified
+infrastructure,Road_MDR101W,geometry,SRC_OSM,5 OSM elements,MultiLineString,R-DUP,verified
+infrastructure,RailwayLine_rail_unnamed_in_OSM,geometry,SRC_OSM,3 OSM elements,MultiLineString,R-DUP,verified
+infrastructure,River_Kali_Nadi,geometry,SRC_OSM,1 OSM elements,MultiLineString,R-DUP,verified
+infrastructure,Drain_drain_ditch_unnamed_in_OSM,geometry,SRC_OSM,24 OSM elements,MultiLineString,R-DUP,verified
+infrastructure,RailwayLine_Eastern_Dedicated_Freight_Corridor,geometry,SRC_OSM,25 OSM elements,MultiLineString,R-DUP,verified
+infrastructure,Canal_canal_unnamed_in_OSM,geometry,SRC_OSM,1 OSM elements,MultiLineString,R-DUP,verified

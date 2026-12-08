@@ -1,0 +1,1476 @@
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix hd: <https://example.org/heuro/id/> .
+@prefix ho: <https://example.org/heuro/ontology#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+hd:P_118661_798 a ho:Parcel ;
+    rdfs:label "Parcel khasra 798, Mataur" ;
+    geo:asWKT "POLYGON((77.71106844463486 29.1394478585173,77.71106070143462 29.139690792811113,77.7113844265207 29.13969874533548,77.71139216896213 29.13945581096278,77.71106844463486 29.1394478585173))"^^geo:wktLiteral ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:areaHectares hd:P_118661_798_area ;
+    ho:geometryQuality "verified_bbox" ;
+    ho:hasClimateObservation hd:NASA_POWER_2026_10,
+        hd:NASA_POWER_2026_11,
+        hd:NASA_POWER_2026_12 ;
+    ho:hasKhasra hd:K_118661_798 ;
+    ho:hasMutation hd:MUT_P_118661_798_1,
+        hd:MUT_P_118661_798_2,
+        hd:MUT_P_118661_798_3 ;
+    ho:hasOwnership hd:OWN_P_118661_798_O_09e2306a,
+        hd:OWN_P_118661_798_O_11b22766,
+        hd:OWN_P_118661_798_O_16acd4c7,
+        hd:OWN_P_118661_798_O_291a60e3,
+        hd:OWN_P_118661_798_O_47b8a089,
+        hd:OWN_P_118661_798_O_4cac8fdd,
+        hd:OWN_P_118661_798_O_5efaac29,
+        hd:OWN_P_118661_798_O_606fd50c,
+        hd:OWN_P_118661_798_O_6aa42057,
+        hd:OWN_P_118661_798_O_91600b00,
+        hd:OWN_P_118661_798_O_9c2c3ce3,
+        hd:OWN_P_118661_798_O_a78ec70b,
+        hd:OWN_P_118661_798_O_d00c915a,
+        hd:OWN_P_118661_798_O_e341255b,
+        hd:OWN_P_118661_798_O_ed297a7f,
+        hd:OWN_P_118661_798_O_f6d97654 ;
+    ho:landCategory "1-क" ;
+    ho:locatedIn hd:V_118661 ;
+    ho:near hd:NEAR_P_118661_798_Canal_canal_unnamed_in_OSM,
+        hd:NEAR_P_118661_798_Drain_drain_ditch_unnamed_in_OSM,
+        hd:NEAR_P_118661_798_RailwayLine_Eastern_Dedicated_Freight_Corridor,
+        hd:NEAR_P_118661_798_RailwayLine_rail_unnamed_in_OSM,
+        hd:NEAR_P_118661_798_RailwayStation_Daurala,
+        hd:NEAR_P_118661_798_River_Kali_Nadi,
+        hd:NEAR_P_118661_798_Road_MDR101W,
+        hd:NEAR_P_118661_798_Road_NH_334,
+        hd:NEAR_P_118661_798_Settlement_Daurala ;
+    ho:observedIn hd:GIBS_MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-18,
+        hd:GIBS_MODIS_Terra_NDVI_8Day_2026-10-16,
+        hd:MODIS_NDVI_A2026257,
+        hd:MODIS_NDVI_A2026273,
+        hd:MODIS_NDVI_A2026289,
+        hd:MODIS_NDVI_A2026305 ;
+    ho:ownedBy hd:O_09e2306a,
+        hd:O_11b22766,
+        hd:O_16acd4c7,
+        hd:O_291a60e3,
+        hd:O_47b8a089,
+        hd:O_4cac8fdd,
+        hd:O_5efaac29,
+        hd:O_606fd50c,
+        hd:O_6aa42057,
+        hd:O_91600b00,
+        hd:O_9c2c3ce3,
+        hd:O_a78ec70b,
+        hd:O_d00c915a,
+        hd:O_e341255b,
+        hd:O_ed297a7f,
+        hd:O_f6d97654 ;
+    ho:recordedInKhata hd:KH_118661_155 ;
+    ho:uncertaintyMetres 20.7 .
+
+hd:P_118661_800 a ho:Parcel ;
+    rdfs:label "Parcel khasra 800, Mataur" ;
+    geo:asWKT "POLYGON((77.71064917397096 29.139209588974325,77.71063503537516 29.139653117107454,77.71112965771847 29.139665269088322,77.71114379419761 29.139221740735085,77.71064917397096 29.139209588974325))"^^geo:wktLiteral ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:areaHectares hd:P_118661_800_area ;
+    ho:geometryQuality "verified_bbox" ;
+    ho:hasClimateObservation hd:NASA_POWER_2026_10,
+        hd:NASA_POWER_2026_11,
+        hd:NASA_POWER_2026_12 ;
+    ho:hasKhasra hd:K_118661_800 ;
+    ho:hasOwnership hd:OWN_P_118661_800_O_09e2306a,
+        hd:OWN_P_118661_800_O_11b22766,
+        hd:OWN_P_118661_800_O_16acd4c7,
+        hd:OWN_P_118661_800_O_291a60e3,
+        hd:OWN_P_118661_800_O_47b8a089,
+        hd:OWN_P_118661_800_O_4cac8fdd,
+        hd:OWN_P_118661_800_O_53a7979f,
+        hd:OWN_P_118661_800_O_5ea041fe,
+        hd:OWN_P_118661_800_O_5efaac29,
+        hd:OWN_P_118661_800_O_606fd50c,
+        hd:OWN_P_118661_800_O_6aa42057,
+        hd:OWN_P_118661_800_O_91600b00,
+        hd:OWN_P_118661_800_O_9c2c3ce3,
+        hd:OWN_P_118661_800_O_a78ec70b,
+        hd:OWN_P_118661_800_O_dc1cbe49,
+        hd:OWN_P_118661_800_O_dd815eb6,
+        hd:OWN_P_118661_800_O_e341255b,
+        hd:OWN_P_118661_800_O_ed297a7f ;
+    ho:landCategory "1-क" ;
+    ho:locatedIn hd:V_118661 ;
+    ho:near hd:NEAR_P_118661_800_Canal_canal_unnamed_in_OSM,
+        hd:NEAR_P_118661_800_Drain_drain_ditch_unnamed_in_OSM,
+        hd:NEAR_P_118661_800_RailwayLine_Eastern_Dedicated_Freight_Corridor,
+        hd:NEAR_P_118661_800_RailwayLine_rail_unnamed_in_OSM,
+        hd:NEAR_P_118661_800_RailwayStation_Daurala,
+        hd:NEAR_P_118661_800_River_Kali_Nadi,
+        hd:NEAR_P_118661_800_Road_MDR101W,
+        hd:NEAR_P_118661_800_Road_NH_334,
+        hd:NEAR_P_118661_800_Settlement_Daurala ;
+    ho:observedIn hd:GIBS_MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-18,
+        hd:GIBS_MODIS_Terra_NDVI_8Day_2026-10-16,
+        hd:MODIS_NDVI_A2026257,
+        hd:MODIS_NDVI_A2026273,
+        hd:MODIS_NDVI_A2026289,
+        hd:MODIS_NDVI_A2026305 ;
+    ho:ownedBy hd:O_09e2306a,
+        hd:O_11b22766,
+        hd:O_16acd4c7,
+        hd:O_291a60e3,
+        hd:O_47b8a089,
+        hd:O_4cac8fdd,
+        hd:O_53a7979f,
+        hd:O_5ea041fe,
+        hd:O_5efaac29,
+        hd:O_606fd50c,
+        hd:O_6aa42057,
+        hd:O_91600b00,
+        hd:O_9c2c3ce3,
+        hd:O_a78ec70b,
+        hd:O_dc1cbe49,
+        hd:O_dd815eb6,
+        hd:O_e341255b,
+        hd:O_ed297a7f ;
+    ho:recordedInKhata hd:KH_118661_155 ;
+    ho:uncertaintyMetres 34.4 .
+
+hd:P_118661_992mi a ho:Parcel ;
+    rdfs:label "Parcel khasra 992मि, Mataur" ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_KHATA155 ;
+    ho:areaHectares hd:P_118661_992mi_area ;
+    ho:geometryQuality "unknown" ;
+    ho:hasKhasra hd:K_118661_992mi ;
+    ho:locatedIn hd:V_118661 ;
+    ho:recordedInKhata hd:KH_118661_155 .
+
+hd:SRC_BHUNAKSHA a ho:Source ;
+    rdfs:label "UP BhuNaksha plot bounding boxes (getPlotByPlotNo), Mataur" ;
+    rdfs:comment "raw file: data/raw/bhunaksha/plot_118661_798_bbox.json; data/raw/bhunaksha/plot_118661_800_bbox.json; method: manual, in a web browser; site TLS certificate expired 2026-12-01" ;
+    prov:atLocation "https://upbhunaksha.gov.in/bhunakshaserver/MapInfo/getPlotByPlotNo" ;
+    prov:generatedAtTime "2026-12-07T21:47:51+05:30"^^xsd:dateTime .
+
+hd:SRC_BRIEF a ho:Source ;
+    rdfs:label "Heuro 'Data Normalization & Knowledge Graph Challenge' PDF v2, section 1 (Pre-Verified Study Area)" ;
+    rdfs:comment "values copied from the assignment brief" ;
+    prov:generatedAtTime "2026-12-07T05:30:00+05:30"^^xsd:dateTime .
+
+hd:SRC_GEODASHBOARD a ho:Source ;
+    rdfs:label "UP Bhulekh GeoDashboard public report (Meerut/Sardhana)" ;
+    rdfs:comment "raw file: data/raw/bhulekh/geodashboard_138_00732_mataur.json; method: Manual capture in a web browser; page opened at the URL given in the brief; selected dropdown option texts/values and the table rows matching मटौर/118661 read with JavaScript and copied verbatim (whitespace in cells shown as ' | ')." ;
+    prov:atLocation "https://upbhulekh.gov.in/GeoDashboard/public_report?distCode=138&tehsilCode=00732" ;
+    prov:generatedAtTime "2026-12-07T21:22:13+05:30"^^xsd:dateTime .
+
+hd:V_118656 a ho:Village ;
+    rdfs:label "Nangli Majra Mataur"@en,
+        "नंगली मजरा मटौर"@hi ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_KHATA155 ;
+    ho:code "118656" ;
+    ho:locatedIn hd:T_00732 .
+
+hd:D_138 a ho:District ;
+    rdfs:label "Meerut"@en,
+        "मेरठ"@hi ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:code "138" ;
+    ho:locatedIn hd:S_09 .
+
+hd:K_118661_798 a ho:Khasra ;
+    ho:gataUniqueCode "1186610798000012" ;
+    ho:isPartPlot false ;
+    ho:khasraNumber "798" .
+
+hd:K_118661_800 a ho:Khasra ;
+    ho:gataUniqueCode "1186610800000012" ;
+    ho:isPartPlot false ;
+    ho:khasraNumber "800" .
+
+hd:K_118661_992mi a ho:Khasra ;
+    ho:gataUniqueCode "1186610992200212" ;
+    ho:isPartPlot true ;
+    ho:khasraNumber "992मि" .
+
+hd:MUT_P_118661_798_1 a ho:MutationOrder ;
+    rdfs:label "ऑनलाइन उत्तराधिकार 20211113800732002852 18-11-2021" ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 .
+
+hd:MUT_P_118661_798_2 a ho:MutationOrder ;
+    rdfs:label "अन्य RK-518 30-7-25" ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 .
+
+hd:MUT_P_118661_798_3 a ho:MutationOrder ;
+    rdfs:label "पुनर्स्थापना (restoration/stay order)" ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 .
+
+hd:NEAR_P_118661_798_Canal_canal_unnamed_in_OSM a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 3445.0 ;
+    ho:toAsset hd:Canal_canal_unnamed_in_OSM ;
+    ho:uncertaintyMetres 20.7 .
+
+hd:NEAR_P_118661_798_Drain_drain_ditch_unnamed_in_OSM a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 321.0 ;
+    ho:toAsset hd:Drain_drain_ditch_unnamed_in_OSM ;
+    ho:uncertaintyMetres 20.7 .
+
+hd:NEAR_P_118661_798_RailwayLine_Eastern_Dedicated_Freight_Corridor a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 364.0 ;
+    ho:toAsset hd:RailwayLine_Eastern_Dedicated_Freight_Corridor ;
+    ho:uncertaintyMetres 20.7 .
+
+hd:NEAR_P_118661_798_RailwayLine_rail_unnamed_in_OSM a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 87.0 ;
+    ho:toAsset hd:RailwayLine_rail_unnamed_in_OSM ;
+    ho:uncertaintyMetres 20.7 .
+
+hd:NEAR_P_118661_798_RailwayStation_Daurala a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 1751.0 ;
+    ho:toAsset hd:RailwayStation_Daurala ;
+    ho:uncertaintyMetres 20.7 .
+
+hd:NEAR_P_118661_798_River_Kali_Nadi a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 3263.0 ;
+    ho:toAsset hd:River_Kali_Nadi ;
+    ho:uncertaintyMetres 20.7 .
+
+hd:NEAR_P_118661_798_Road_MDR101W a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 2044.0 ;
+    ho:toAsset hd:Road_MDR101W ;
+    ho:uncertaintyMetres 20.7 .
+
+hd:NEAR_P_118661_798_Road_NH_334 a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 218.0 ;
+    ho:toAsset hd:Road_NH_334 ;
+    ho:uncertaintyMetres 20.7 .
+
+hd:NEAR_P_118661_798_Settlement_Daurala a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 2772.0 ;
+    ho:toAsset hd:Settlement_Daurala ;
+    ho:uncertaintyMetres 20.7 .
+
+hd:NEAR_P_118661_800_Canal_canal_unnamed_in_OSM a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 3409.0 ;
+    ho:toAsset hd:Canal_canal_unnamed_in_OSM ;
+    ho:uncertaintyMetres 34.4 .
+
+hd:NEAR_P_118661_800_Drain_drain_ditch_unnamed_in_OSM a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 299.0 ;
+    ho:toAsset hd:Drain_drain_ditch_unnamed_in_OSM ;
+    ho:uncertaintyMetres 34.4 .
+
+hd:NEAR_P_118661_800_RailwayLine_Eastern_Dedicated_Freight_Corridor a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 331.0 ;
+    ho:toAsset hd:RailwayLine_Eastern_Dedicated_Freight_Corridor ;
+    ho:uncertaintyMetres 34.4 .
+
+hd:NEAR_P_118661_800_RailwayLine_rail_unnamed_in_OSM a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 47.0 ;
+    ho:toAsset hd:RailwayLine_rail_unnamed_in_OSM ;
+    ho:uncertaintyMetres 34.4 .
+
+hd:NEAR_P_118661_800_RailwayStation_Daurala a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 1718.0 ;
+    ho:toAsset hd:RailwayStation_Daurala ;
+    ho:uncertaintyMetres 34.4 .
+
+hd:NEAR_P_118661_800_River_Kali_Nadi a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 3281.0 ;
+    ho:toAsset hd:River_Kali_Nadi ;
+    ho:uncertaintyMetres 34.4 .
+
+hd:NEAR_P_118661_800_Road_MDR101W a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 2020.0 ;
+    ho:toAsset hd:Road_MDR101W ;
+    ho:uncertaintyMetres 34.4 .
+
+hd:NEAR_P_118661_800_Road_NH_334 a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 241.0 ;
+    ho:toAsset hd:Road_NH_334 ;
+    ho:uncertaintyMetres 34.4 .
+
+hd:NEAR_P_118661_800_Settlement_Daurala a ho:Proximity ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "estimated" ;
+    ho:distanceMethod "PostGIS ST_Distance(geography) from the parcel geometry (BhuNaksha bounding box; see uncertaintyMetres)" ;
+    ho:distanceMetres 2739.0 ;
+    ho:toAsset hd:Settlement_Daurala ;
+    ho:uncertaintyMetres 34.4 .
+
+hd:OWN_P_118661_798_O_09e2306a a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:owner hd:O_09e2306a ;
+    ho:share 0.168 ;
+    ho:shareAreaHectares 0.0042 ;
+    ho:shareFraction "42/250" .
+
+hd:OWN_P_118661_798_O_11b22766 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:owner hd:O_11b22766 ;
+    ho:share 0.016 ;
+    ho:shareAreaHectares 0.0004 ;
+    ho:shareFraction "4/250" .
+
+hd:OWN_P_118661_798_O_16acd4c7 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:owner hd:O_16acd4c7 ;
+    ho:share 0.084 ;
+    ho:shareAreaHectares 0.0021 ;
+    ho:shareFraction "21/250" .
+
+hd:OWN_P_118661_798_O_291a60e3 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:owner hd:O_291a60e3 ;
+    ho:share 0.008 ;
+    ho:shareAreaHectares 0.0002 ;
+    ho:shareFraction "2/250" .
+
+hd:OWN_P_118661_798_O_47b8a089 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:owner hd:O_47b8a089 ;
+    ho:share 0.084 ;
+    ho:shareAreaHectares 0.0021 ;
+    ho:shareFraction "21/250" .
+
+hd:OWN_P_118661_798_O_4cac8fdd a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:owner hd:O_4cac8fdd ;
+    ho:share 0.08 ;
+    ho:shareAreaHectares 0.002 ;
+    ho:shareFraction "20/250" .
+
+hd:OWN_P_118661_798_O_5efaac29 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:owner hd:O_5efaac29 ;
+    ho:share 0.012 ;
+    ho:shareAreaHectares 0.0003 ;
+    ho:shareFraction "3/250" .
+
+hd:OWN_P_118661_798_O_606fd50c a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:owner hd:O_606fd50c ;
+    ho:share 0.04 ;
+    ho:shareAreaHectares 0.001 ;
+    ho:shareFraction "10/250" .
+
+hd:OWN_P_118661_798_O_6aa42057 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:owner hd:O_6aa42057 ;
+    ho:share 0.008 ;
+    ho:shareAreaHectares 0.0002 ;
+    ho:shareFraction "2/250" .
+
+hd:OWN_P_118661_798_O_91600b00 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:owner hd:O_91600b00 ;
+    ho:share 0.248 ;
+    ho:shareAreaHectares 0.0062 ;
+    ho:shareFraction "62/250" .
+
+hd:OWN_P_118661_798_O_9c2c3ce3 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:owner hd:O_9c2c3ce3 ;
+    ho:share 0.016 ;
+    ho:shareAreaHectares 0.0004 ;
+    ho:shareFraction "4/250" .
+
+hd:OWN_P_118661_798_O_a78ec70b a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:owner hd:O_a78ec70b ;
+    ho:share 0.008 ;
+    ho:shareAreaHectares 0.0002 ;
+    ho:shareFraction "2/250" .
+
+hd:OWN_P_118661_798_O_d00c915a a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:owner hd:O_d00c915a ;
+    ho:share 0.084 ;
+    ho:shareAreaHectares 0.0021 ;
+    ho:shareFraction "21/250" .
+
+hd:OWN_P_118661_798_O_e341255b a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:owner hd:O_e341255b ;
+    ho:share 0.04 ;
+    ho:shareAreaHectares 0.001 ;
+    ho:shareFraction "10/250" .
+
+hd:OWN_P_118661_798_O_ed297a7f a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:owner hd:O_ed297a7f ;
+    ho:share 0.084 ;
+    ho:shareAreaHectares 0.0021 ;
+    ho:shareFraction "21/250" .
+
+hd:OWN_P_118661_798_O_f6d97654 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:owner hd:O_f6d97654 ;
+    ho:share 0.02 ;
+    ho:shareAreaHectares 0.0005 ;
+    ho:shareFraction "5/250" .
+
+hd:OWN_P_118661_800_O_09e2306a a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_09e2306a ;
+    ho:share 0.16692913 ;
+    ho:shareAreaHectares 0.0212 ;
+    ho:shareFraction "212/1270" .
+
+hd:OWN_P_118661_800_O_11b22766 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_11b22766 ;
+    ho:share 0.01417323 ;
+    ho:shareAreaHectares 0.0018 ;
+    ho:shareFraction "18/1270" .
+
+hd:OWN_P_118661_800_O_16acd4c7 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_16acd4c7 ;
+    ho:share 0.08346457 ;
+    ho:shareAreaHectares 0.0106 ;
+    ho:shareFraction "106/1270" .
+
+hd:OWN_P_118661_800_O_291a60e3 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_291a60e3 ;
+    ho:share 0.00708661 ;
+    ho:shareAreaHectares 0.0009 ;
+    ho:shareFraction "9/1270" .
+
+hd:OWN_P_118661_800_O_47b8a089 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_47b8a089 ;
+    ho:share 0.08346457 ;
+    ho:shareAreaHectares 0.0106 ;
+    ho:shareFraction "106/1270" .
+
+hd:OWN_P_118661_800_O_4cac8fdd a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_4cac8fdd ;
+    ho:share 0.08346457 ;
+    ho:shareAreaHectares 0.0106 ;
+    ho:shareFraction "106/1270" .
+
+hd:OWN_P_118661_800_O_53a7979f a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_53a7979f ;
+    ho:share 0.00708661 ;
+    ho:shareAreaHectares 0.0009 ;
+    ho:shareFraction "9/1270" .
+
+hd:OWN_P_118661_800_O_5ea041fe a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_5ea041fe ;
+    ho:share 0.00629921 ;
+    ho:shareAreaHectares 0.0008 ;
+    ho:shareFraction "8/1270" .
+
+hd:OWN_P_118661_800_O_5efaac29 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_5efaac29 ;
+    ho:share 0.01417323 ;
+    ho:shareAreaHectares 0.0018 ;
+    ho:shareFraction "18/1270" .
+
+hd:OWN_P_118661_800_O_606fd50c a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_606fd50c ;
+    ho:share 0.04173228 ;
+    ho:shareAreaHectares 0.0053 ;
+    ho:shareFraction "53/1270" .
+
+hd:OWN_P_118661_800_O_6aa42057 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_6aa42057 ;
+    ho:share 0.00708661 ;
+    ho:shareAreaHectares 0.0009 ;
+    ho:shareFraction "9/1270" .
+
+hd:OWN_P_118661_800_O_91600b00 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_91600b00 ;
+    ho:share 0.2496063 ;
+    ho:shareAreaHectares 0.0317 ;
+    ho:shareFraction "317/1270" .
+
+hd:OWN_P_118661_800_O_9c2c3ce3 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_9c2c3ce3 ;
+    ho:share 0.01338583 ;
+    ho:shareAreaHectares 0.0017 ;
+    ho:shareFraction "17/1270" .
+
+hd:OWN_P_118661_800_O_a78ec70b a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_a78ec70b ;
+    ho:share 0.00708661 ;
+    ho:shareAreaHectares 0.0009 ;
+    ho:shareFraction "9/1270" .
+
+hd:OWN_P_118661_800_O_dc1cbe49 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_dc1cbe49 ;
+    ho:share 0.00708661 ;
+    ho:shareAreaHectares 0.0009 ;
+    ho:shareFraction "9/1270" .
+
+hd:OWN_P_118661_800_O_dd815eb6 a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_dd815eb6 ;
+    ho:share 0.08346457 ;
+    ho:shareAreaHectares 0.0106 ;
+    ho:shareFraction "106/1270" .
+
+hd:OWN_P_118661_800_O_e341255b a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_e341255b ;
+    ho:share 0.04094488 ;
+    ho:shareAreaHectares 0.0052 ;
+    ho:shareFraction "52/1270" .
+
+hd:OWN_P_118661_800_O_ed297a7f a ho:Ownership ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:owner hd:O_ed297a7f ;
+    ho:share 0.08346457 ;
+    ho:shareAreaHectares 0.0106 ;
+    ho:shareFraction "106/1270" .
+
+hd:POWER_20261001 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-01"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 5.4639 ;
+    ho:tempC 25.38 .
+
+hd:POWER_20261002 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-02"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 5.4222 ;
+    ho:tempC 25.49 .
+
+hd:POWER_20261003 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-03"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 5.3472 ;
+    ho:tempC 25.79 .
+
+hd:POWER_20261004 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-04"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 5.2889 ;
+    ho:tempC 25.5 .
+
+hd:POWER_20261005 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-05"^^xsd:date ;
+    ho:precipMm 0.04 ;
+    ho:solarKwhM2 5.1694 ;
+    ho:tempC 25.65 .
+
+hd:POWER_20261006 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-06"^^xsd:date ;
+    ho:precipMm 0.19 ;
+    ho:solarKwhM2 5.0222 ;
+    ho:tempC 25.6 .
+
+hd:POWER_20261007 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-07"^^xsd:date ;
+    ho:precipMm 0.46 ;
+    ho:solarKwhM2 4.9833 ;
+    ho:tempC 24.9 .
+
+hd:POWER_20261008 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-08"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.9222 ;
+    ho:tempC 24.55 .
+
+hd:POWER_20261009 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-09"^^xsd:date ;
+    ho:precipMm 1.62 ;
+    ho:solarKwhM2 4.2556 ;
+    ho:tempC 24.72 .
+
+hd:POWER_20261010 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-10"^^xsd:date ;
+    ho:precipMm 0.04 ;
+    ho:solarKwhM2 4.5889 ;
+    ho:tempC 23.5 .
+
+hd:POWER_20261011 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-11"^^xsd:date ;
+    ho:precipMm 8.09 ;
+    ho:solarKwhM2 2.5806 ;
+    ho:tempC 23.91 .
+
+hd:POWER_20261012 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-12"^^xsd:date ;
+    ho:precipMm 7.22 ;
+    ho:solarKwhM2 4.8944 ;
+    ho:tempC 24.68 .
+
+hd:POWER_20261013 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-13"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.9056 ;
+    ho:tempC 25.25 .
+
+hd:POWER_20261014 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-14"^^xsd:date ;
+    ho:precipMm 0.13 ;
+    ho:solarKwhM2 4.7611 ;
+    ho:tempC 24.71 .
+
+hd:POWER_20261015 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-15"^^xsd:date ;
+    ho:precipMm 8.03 ;
+    ho:solarKwhM2 1.3167 ;
+    ho:tempC 23.51 .
+
+hd:POWER_20261016 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-16"^^xsd:date ;
+    ho:precipMm 3.2 ;
+    ho:solarKwhM2 4.7722 ;
+    ho:tempC 22.58 .
+
+hd:POWER_20261017 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-17"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.8278 ;
+    ho:tempC 24.04 .
+
+hd:POWER_20261018 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-18"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.9417 ;
+    ho:tempC 23.44 .
+
+hd:POWER_20261019 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-19"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.9 ;
+    ho:tempC 22.92 .
+
+hd:POWER_20261020 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-20"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.825 ;
+    ho:tempC 21.77 .
+
+hd:POWER_20261021 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-21"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.7139 ;
+    ho:tempC 22.59 .
+
+hd:POWER_20261022 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-22"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.6917 ;
+    ho:tempC 22.64 .
+
+hd:POWER_20261023 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-23"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.6333 ;
+    ho:tempC 22.36 .
+
+hd:POWER_20261024 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-24"^^xsd:date ;
+    ho:precipMm 0.2 ;
+    ho:solarKwhM2 4.5361 ;
+    ho:tempC 22.54 .
+
+hd:POWER_20261025 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-25"^^xsd:date ;
+    ho:precipMm 0.15 ;
+    ho:solarKwhM2 4.5333 ;
+    ho:tempC 21.91 .
+
+hd:POWER_20261026 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-26"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.6028 ;
+    ho:tempC 21.39 .
+
+hd:POWER_20261027 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-27"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.5611 ;
+    ho:tempC 21.75 .
+
+hd:POWER_20261028 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-28"^^xsd:date ;
+    ho:precipMm 0.06 ;
+    ho:solarKwhM2 4.5306 ;
+    ho:tempC 22.52 .
+
+hd:POWER_20261029 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-29"^^xsd:date ;
+    ho:precipMm 28.33 ;
+    ho:solarKwhM2 0.8083 ;
+    ho:tempC 20.91 .
+
+hd:POWER_20261030 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-30"^^xsd:date ;
+    ho:precipMm 0.88 ;
+    ho:solarKwhM2 1.025 ;
+    ho:tempC 22.15 .
+
+hd:POWER_20261031 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:observationDate "2026-10-31"^^xsd:date ;
+    ho:precipMm 0.12 ;
+    ho:solarKwhM2 4.2 ;
+    ho:tempC 22.47 .
+
+hd:POWER_20261101 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-01"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.2528 ;
+    ho:tempC 23.08 .
+
+hd:POWER_20261102 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-02"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.1944 ;
+    ho:tempC 23.08 .
+
+hd:POWER_20261103 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-03"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.2889 ;
+    ho:tempC 22.95 .
+
+hd:POWER_20261104 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-04"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.2667 ;
+    ho:tempC 22.49 .
+
+hd:POWER_20261105 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-05"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.1972 ;
+    ho:tempC 22.44 .
+
+hd:POWER_20261106 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-06"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.1111 ;
+    ho:tempC 22.66 .
+
+hd:POWER_20261107 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-07"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.1167 ;
+    ho:tempC 22.92 .
+
+hd:POWER_20261108 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-08"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.0361 ;
+    ho:tempC 22.49 .
+
+hd:POWER_20261109 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-09"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.9722 ;
+    ho:tempC 22.41 .
+
+hd:POWER_20261110 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-10"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 4.0139 ;
+    ho:tempC 23.04 .
+
+hd:POWER_20261111 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-11"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.9806 ;
+    ho:tempC 22.53 .
+
+hd:POWER_20261112 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-12"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.6139 ;
+    ho:tempC 22.3 .
+
+hd:POWER_20261113 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-13"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.3306 ;
+    ho:tempC 22.55 .
+
+hd:POWER_20261114 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-14"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 2.5833 ;
+    ho:tempC 23.1 .
+
+hd:POWER_20261115 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-15"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.7389 ;
+    ho:tempC 23.57 .
+
+hd:POWER_20261116 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-16"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.9361 ;
+    ho:tempC 20.46 .
+
+hd:POWER_20261117 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-17"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.8667 ;
+    ho:tempC 19.55 .
+
+hd:POWER_20261118 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-18"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.9222 ;
+    ho:tempC 19.33 .
+
+hd:POWER_20261119 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-19"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.8806 ;
+    ho:tempC 20.18 .
+
+hd:POWER_20261120 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-20"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.7972 ;
+    ho:tempC 20.87 .
+
+hd:POWER_20261121 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-21"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.6417 ;
+    ho:tempC 20.01 .
+
+hd:POWER_20261122 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-22"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.6361 ;
+    ho:tempC 20.29 .
+
+hd:POWER_20261123 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-23"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.725 ;
+    ho:tempC 17.96 .
+
+hd:POWER_20261124 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-24"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.7667 ;
+    ho:tempC 17.69 .
+
+hd:POWER_20261125 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-25"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.7139 ;
+    ho:tempC 18.11 .
+
+hd:POWER_20261126 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-26"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.6639 ;
+    ho:tempC 18.6 .
+
+hd:POWER_20261127 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-27"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.5583 ;
+    ho:tempC 19.24 .
+
+hd:POWER_20261128 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-28"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.4917 ;
+    ho:tempC 18.78 .
+
+hd:POWER_20261129 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-29"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:solarKwhM2 3.475 ;
+    ho:tempC 19.72 .
+
+hd:POWER_20261130 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-11-30"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:tempC 19.82 .
+
+hd:POWER_20261201 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-12-01"^^xsd:date ;
+    ho:precipMm 0.0 ;
+    ho:tempC 18.61 .
+
+hd:POWER_20261202 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-12-02"^^xsd:date .
+
+hd:POWER_20261203 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-12-03"^^xsd:date .
+
+hd:POWER_20261204 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-12-04"^^xsd:date .
+
+hd:POWER_20261205 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-12-05"^^xsd:date .
+
+hd:POWER_20261206 a ho:DailyClimateValue ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:observationDate "2026-12-06"^^xsd:date .
+
+hd:P_118661_798_area a ho:Measurement ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:confidence "verified" ;
+    ho:normalizationRule "R-AREA" ;
+    ho:originalValue "0.025000 हे०" ;
+    ho:unit "hectare" ;
+    ho:value 0.025 .
+
+hd:P_118661_800_area a ho:Measurement ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_800 ;
+    ho:confidence "verified" ;
+    ho:normalizationRule "R-AREA" ;
+    ho:originalValue "0.127000 हे०" ;
+    ho:unit "hectare" ;
+    ho:value 0.127 .
+
+hd:P_118661_992mi_area a ho:Measurement ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_KHATA155 ;
+    ho:confidence "unknown" ;
+    ho:normalizationRule "NOT-CAPTURED" ;
+    ho:unit "hectare" .
+
+hd:SRC_GIBS_NDVI8DAY a ho:Source ;
+    rdfs:label "NASA GIBS WMS MODIS_Terra_NDVI_8Day" ;
+    rdfs:comment "raw file: data/raw/gibs/MODIS_Terra_NDVI_8Day_2026-10-16.png; method: HTTP GET GIBS WMS GetMap" ;
+    prov:atLocation "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=MODIS_Terra_NDVI_8Day&STYLES=&CRS=EPSG:4326&BBOX=29.10,77.67,29.18,77.76&WIDTH=512&HEIGHT=512&FORMAT=image/png&TIME=2026-10-16" ;
+    prov:generatedAtTime "2026-12-07T21:10:58+05:30"^^xsd:dateTime .
+
+hd:SRC_GIBS_TRUECOLOR a ho:Source ;
+    rdfs:label "NASA GIBS WMS MODIS_Terra_CorrectedReflectance_TrueColor" ;
+    rdfs:comment "raw file: data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-18.png; method: HTTP GET GIBS WMS GetMap" ;
+    prov:atLocation "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&STYLES=&CRS=EPSG:4326&BBOX=29.10,77.67,29.18,77.76&WIDTH=512&HEIGHT=512&FORMAT=image/png&TIME=2026-10-18" ;
+    prov:generatedAtTime "2026-12-07T21:12:31+05:30"^^xsd:dateTime .
+
+hd:S_09 a ho:State ;
+    rdfs:label "Uttar Pradesh"@en,
+        "उत्तर प्रदेश"@hi ;
+    ho:code "09" .
+
+hd:Canal_canal_unnamed_in_OSM a ho:Canal ;
+    rdfs:label "canal (unnamed in OSM)" ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "unknown" .
+
+hd:Drain_drain_ditch_unnamed_in_OSM a ho:Drain ;
+    rdfs:label "drain/ditch (unnamed in OSM)" ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "unknown" .
+
+hd:GIBS_MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-18 a ho:SatelliteObservation ;
+    prov:wasDerivedFrom hd:SRC_GIBS_TRUECOLOR ;
+    ho:imageUrl "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&STYLES=&CRS=EPSG:4326&BBOX=29.10,77.67,29.18,77.76&WIDTH=512&HEIGHT=512&FORMAT=image/png&TIME=2026-10-18"^^xsd:anyURI ;
+    ho:observationDate "2026-10-18"^^xsd:date ;
+    ho:product "MODIS_Terra_CorrectedReflectance_TrueColor" .
+
+hd:GIBS_MODIS_Terra_NDVI_8Day_2026-10-16 a ho:SatelliteObservation ;
+    prov:wasDerivedFrom hd:SRC_GIBS_NDVI8DAY ;
+    ho:imageUrl "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=MODIS_Terra_NDVI_8Day&STYLES=&CRS=EPSG:4326&BBOX=29.10,77.67,29.18,77.76&WIDTH=512&HEIGHT=512&FORMAT=image/png&TIME=2026-10-16"^^xsd:anyURI ;
+    ho:observationDate "2026-10-16"^^xsd:date ;
+    ho:product "MODIS_Terra_NDVI_8Day" .
+
+hd:MODIS_NDVI_A2026257 a ho:SatelliteObservation ;
+    prov:wasDerivedFrom hd:SRC_MODIS_ORNL ;
+    ho:ndvi 0.7053 ;
+    ho:observationDate "2026-09-14"^^xsd:date ;
+    ho:product "MOD13Q1 250m_16_days_NDVI" .
+
+hd:MODIS_NDVI_A2026273 a ho:SatelliteObservation ;
+    prov:wasDerivedFrom hd:SRC_MODIS_ORNL ;
+    ho:ndvi 0.7171 ;
+    ho:observationDate "2026-09-30"^^xsd:date ;
+    ho:product "MOD13Q1 250m_16_days_NDVI" .
+
+hd:MODIS_NDVI_A2026289 a ho:SatelliteObservation ;
+    prov:wasDerivedFrom hd:SRC_MODIS_ORNL ;
+    ho:ndvi 0.643 ;
+    ho:observationDate "2026-10-16"^^xsd:date ;
+    ho:product "MOD13Q1 250m_16_days_NDVI" .
+
+hd:MODIS_NDVI_A2026305 a ho:SatelliteObservation ;
+    prov:wasDerivedFrom hd:SRC_MODIS_ORNL ;
+    ho:ndvi 0.5342 ;
+    ho:observationDate "2026-11-01"^^xsd:date ;
+    ho:product "MOD13Q1 250m_16_days_NDVI" .
+
+hd:NASA_POWER_2026_10 a ho:ClimateObservation ;
+    rdfs:label "NASA POWER 2026-10 (daily T2M, PRECTOTCORR, ALLSKY_SFC_SW_DWN)" ;
+    prov:wasDerivedFrom hd:SRC_POWER_OCT ;
+    ho:fillDays 0 ;
+    ho:hasDailyValue hd:POWER_20261001,
+        hd:POWER_20261002,
+        hd:POWER_20261003,
+        hd:POWER_20261004,
+        hd:POWER_20261005,
+        hd:POWER_20261006,
+        hd:POWER_20261007,
+        hd:POWER_20261008,
+        hd:POWER_20261009,
+        hd:POWER_20261010,
+        hd:POWER_20261011,
+        hd:POWER_20261012,
+        hd:POWER_20261013,
+        hd:POWER_20261014,
+        hd:POWER_20261015,
+        hd:POWER_20261016,
+        hd:POWER_20261017,
+        hd:POWER_20261018,
+        hd:POWER_20261019,
+        hd:POWER_20261020,
+        hd:POWER_20261021,
+        hd:POWER_20261022,
+        hd:POWER_20261023,
+        hd:POWER_20261024,
+        hd:POWER_20261025,
+        hd:POWER_20261026,
+        hd:POWER_20261027,
+        hd:POWER_20261028,
+        hd:POWER_20261029,
+        hd:POWER_20261030,
+        hd:POWER_20261031 ;
+    ho:meanSolarKwhM2 4.388 ;
+    ho:meanTempC 23.58 ;
+    ho:periodEnd "2026-10-31"^^xsd:date ;
+    ho:periodStart "2026-10-01"^^xsd:date ;
+    ho:precipFillDays 0 ;
+    ho:solarFillDays 0 ;
+    ho:totalPrecipMm 58.76 ;
+    ho:validDays 31 .
+
+hd:NASA_POWER_2026_11 a ho:ClimateObservation ;
+    rdfs:label "NASA POWER 2026-11 (daily T2M, PRECTOTCORR, ALLSKY_SFC_SW_DWN)" ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:fillDays 0 ;
+    ho:hasDailyValue hd:POWER_20261101,
+        hd:POWER_20261102,
+        hd:POWER_20261103,
+        hd:POWER_20261104,
+        hd:POWER_20261105,
+        hd:POWER_20261106,
+        hd:POWER_20261107,
+        hd:POWER_20261108,
+        hd:POWER_20261109,
+        hd:POWER_20261110,
+        hd:POWER_20261111,
+        hd:POWER_20261112,
+        hd:POWER_20261113,
+        hd:POWER_20261114,
+        hd:POWER_20261115,
+        hd:POWER_20261116,
+        hd:POWER_20261117,
+        hd:POWER_20261118,
+        hd:POWER_20261119,
+        hd:POWER_20261120,
+        hd:POWER_20261121,
+        hd:POWER_20261122,
+        hd:POWER_20261123,
+        hd:POWER_20261124,
+        hd:POWER_20261125,
+        hd:POWER_20261126,
+        hd:POWER_20261127,
+        hd:POWER_20261128,
+        hd:POWER_20261129,
+        hd:POWER_20261130 ;
+    ho:meanSolarKwhM2 3.820 ;
+    ho:meanTempC 21.07 ;
+    ho:periodEnd "2026-11-30"^^xsd:date ;
+    ho:periodStart "2026-11-01"^^xsd:date ;
+    ho:precipFillDays 0 ;
+    ho:solarFillDays 1 ;
+    ho:totalPrecipMm 0.00 ;
+    ho:validDays 30 .
+
+hd:NASA_POWER_2026_12 a ho:ClimateObservation ;
+    rdfs:label "NASA POWER 2026-12 (daily T2M, PRECTOTCORR, ALLSKY_SFC_SW_DWN)" ;
+    prov:wasDerivedFrom hd:SRC_POWER_NOV_DEC ;
+    ho:fillDays 5 ;
+    ho:hasDailyValue hd:POWER_20261201,
+        hd:POWER_20261202,
+        hd:POWER_20261203,
+        hd:POWER_20261204,
+        hd:POWER_20261205,
+        hd:POWER_20261206 ;
+    ho:meanTempC 18.61 ;
+    ho:periodEnd "2026-12-06"^^xsd:date ;
+    ho:periodStart "2026-12-01"^^xsd:date ;
+    ho:precipFillDays 5 ;
+    ho:solarFillDays 6 ;
+    ho:totalPrecipMm 0.00 ;
+    ho:validDays 1 .
+
+hd:O_53a7979f a ho:Owner ;
+    rdfs:label "हर्षित"@hi,
+        "Harshit"@hi-Latn ;
+    ho:isMinor true ;
+    ho:ownerType "individual_minor" ;
+    ho:relationName "संजीव चौहान" .
+
+hd:O_5ea041fe a ho:Owner ;
+    rdfs:label "शिवाली"@hi,
+        "Shivali"@hi-Latn ;
+    ho:isMinor true ;
+    ho:ownerType "individual_minor" ;
+    ho:relationName "संजीव चौहान" .
+
+hd:O_d00c915a a ho:Owner ;
+    rdfs:label "शान्ति देवी"@hi,
+        "Shanti Devi"@hi-Latn ;
+    ho:isMinor false ;
+    ho:ownerType "individual" ;
+    ho:possibleSameAs hd:O_dd815eb6 ;
+    ho:relationName "सरदार सिंह" .
+
+hd:O_dc1cbe49 a ho:Owner ;
+    rdfs:label "पूजा"@hi,
+        "Pooja"@hi-Latn ;
+    ho:isMinor false ;
+    ho:ownerType "individual" ;
+    ho:relationName "संजीव चौहान" .
+
+hd:O_f6d97654 a ho:Owner ;
+    rdfs:label "संजीव चौहान"@hi,
+        "Sanjeev Chauhan"@hi-Latn ;
+    ho:isMinor false ;
+    ho:ownerType "individual" ;
+    ho:relationName "धर्मपाल" .
+
+hd:RailwayLine_Eastern_Dedicated_Freight_Corridor a ho:RailwayLine ;
+    rdfs:label "Eastern Dedicated Freight Corridor" ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "verified" ;
+    ho:ref "EDFC" .
+
+hd:RailwayLine_rail_unnamed_in_OSM a ho:RailwayLine ;
+    rdfs:label "rail (unnamed in OSM)" ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "unknown" .
+
+hd:RailwayStation_Daurala a ho:RailwayStation ;
+    rdfs:label "Daurala Railway Station" ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:alias "दौराला" ;
+    ho:confidence "verified" ;
+    ho:ref "DRLA" .
+
+hd:River_Kali_Nadi a ho:River ;
+    rdfs:label "Kali Nadi" ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "verified" .
+
+hd:Road_MDR101W a ho:Road ;
+    rdfs:label "MDR101W" ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:confidence "verified" ;
+    ho:ref "MDR101W" .
+
+hd:Road_NH_334 a ho:Road ;
+    rdfs:label "NH-334" ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:alias "Meerut Bypass",
+        "NH-58",
+        "NH334" ;
+    ho:confidence "verified" ;
+    ho:ref "NH-334" .
+
+hd:Settlement_Daurala a ho:Settlement ;
+    rdfs:label "Daurala" ;
+    prov:wasDerivedFrom hd:SRC_OSM ;
+    ho:alias "दौराला" ;
+    ho:confidence "verified" .
+
+hd:T_00732 a ho:Tehsil ;
+    rdfs:label "Sardhana"@en,
+        "सरधना"@hi ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:code "00732" ;
+    ho:locatedIn hd:D_138 .
+
+hd:KH_118661_155 a ho:Khata ;
+    rdfs:label "Khata 155 (Mataur)" ;
+    ho:formerKhataNumber "158" ;
+    ho:khataNumber "155" ;
+    ho:originalValue "00155" .
+
+hd:O_dd815eb6 a ho:Owner ;
+    rdfs:label "शान्ति"@hi,
+        "Shanti"@hi-Latn ;
+    ho:isMinor false ;
+    ho:ownerType "individual" ;
+    ho:relationName "सरदार सिंह" .
+
+hd:SRC_BHULEKH_KHATA155 a ho:Source ;
+    rdfs:label "UP Bhulekh search by khata 155" ;
+    rdfs:comment "raw file: data/raw/bhulekh/khata_00155_search_results.json; method: Result list read from the page in a web browser and copied verbatim (format on page: 'khata : khasra : gata unique code')." ;
+    prov:atLocation "https://upbhulekh.gov.in/#/khatauni_rtk" ;
+    prov:generatedAtTime "2026-12-07T20:41:00+05:30"^^xsd:dateTime .
+
+hd:V_118661 a ho:Village ;
+    rdfs:label "Mataur"@en,
+        "मटौर"@hi ;
+    prov:wasDerivedFrom hd:SRC_BHULEKH_798 ;
+    ho:code "118661" ;
+    ho:locatedIn hd:T_00732 .
+
+hd:O_09e2306a a ho:Owner ;
+    rdfs:label "चौहल सिंह"@hi,
+        "Chauhal Singh"@hi-Latn ;
+    ho:isMinor false ;
+    ho:ownerType "individual" ;
+    ho:relationName "चरन सिंह" .
+
+hd:O_11b22766 a ho:Owner ;
+    rdfs:label "ब्रजबाला"@hi,
+        "Brajbala"@hi-Latn ;
+    ho:isMinor false ;
+    ho:ownerType "individual" ;
+    ho:relationName "ब्रजभूषण" .
+
+hd:O_16acd4c7 a ho:Owner ;
+    rdfs:label "राजीव कुमार"@hi,
+        "Rajeev Kumar"@hi-Latn ;
+    ho:isMinor false ;
+    ho:ownerType "individual" ;
+    ho:relationName "सरदार सिंह" .
+
+hd:O_291a60e3 a ho:Owner ;
+    rdfs:label "अवंतिका"@hi,
+        "Avantika"@hi-Latn ;
+    ho:isMinor true ;
+    ho:ownerType "individual_minor" ;
+    ho:relationName "संदीप चौहान" .
+
+hd:O_47b8a089 a ho:Owner ;
+    rdfs:label "जबर सिहं"@hi,
+        "Jabar Singh"@hi-Latn ;
+    ho:isMinor false ;
+    ho:ownerType "individual" ;
+    ho:relationName "राजेन्द्रपाल" .
+
+hd:O_4cac8fdd a ho:Owner ;
+    rdfs:label "पुष्पेन्दर"@hi,
+        "Pushpendar"@hi-Latn ;
+    ho:isMinor false ;
+    ho:ownerType "individual" ;
+    ho:relationName "राजेन्द्रपाल" .
+
+hd:O_5efaac29 a ho:Owner ;
+    rdfs:label "दीपाक्षी चौहान"@hi,
+        "Deepakshi Chauhan"@hi-Latn ;
+    ho:isMinor false ;
+    ho:ownerType "individual" ;
+    ho:relationName "ब्रजभूषण" .
+
+hd:O_606fd50c a ho:Owner ;
+    rdfs:label "रण सिहं"@hi,
+        "Ran Singh"@hi-Latn ;
+    ho:isMinor false ;
+    ho:ownerType "individual" ;
+    ho:relationName "सलेकचन्द" .
+
+hd:O_6aa42057 a ho:Owner ;
+    rdfs:label "अनुराधा चौहान"@hi,
+        "Anuradha Chauhan"@hi-Latn ;
+    ho:isMinor false ;
+    ho:ownerType "individual" ;
+    ho:relationName "संदीप चौहान" .
+
+hd:O_91600b00 a ho:Owner ;
+    rdfs:label "विरेन्द्र कुमार चौहान"@hi,
+        "Virendra Kumar Chauhan"@hi-Latn ;
+    ho:isMinor false ;
+    ho:ownerType "individual" ;
+    ho:relationName "सुखवीरसिंह" .
+
+hd:O_9c2c3ce3 a ho:Owner ;
+    rdfs:label "अंकित चौहान"@hi,
+        "Ankit Chauhan"@hi-Latn ;
+    ho:isMinor false ;
+    ho:ownerType "individual" ;
+    ho:relationName "ब्रजभूषण" .
+
+hd:O_a78ec70b a ho:Owner ;
+    rdfs:label "वेदांत"@hi,
+        "Vedant"@hi-Latn ;
+    ho:isMinor true ;
+    ho:ownerType "individual_minor" ;
+    ho:relationName "संदीप चौहान" .
+
+hd:O_e341255b a ho:Owner ;
+    rdfs:label "भूप सिहं"@hi,
+        "Bhoop Singh"@hi-Latn ;
+    ho:isMinor false ;
+    ho:ownerType "individual" ;
+    ho:relationName "सलेकचन्द" .
+
+hd:O_ed297a7f a ho:Owner ;
+    rdfs:label "अजीत सिंह"@hi,
+        "Ajeet Singh"@hi-Latn ;
+    ho:isMinor false ;
+    ho:ownerType "individual" ;
+    ho:relationName "सरदार सिंह" .
+
+hd:SRC_MODIS_ORNL a ho:Source ;
+    rdfs:label "NASA MODIS MOD13Q1 v6.1 NDVI via ORNL DAAC web service" ;
+    rdfs:comment "raw file: data/raw/modis_ndvi/MOD13Q1_NDVI_A2026244_A2026335.json; method: HTTP GET ORNL DAAC MODIS web service" ;
+    prov:atLocation "https://modis.ornl.gov/rst/api/v1/MOD13Q1/subset?latitude=29.137756&longitude=77.71622&band=250m_16_days_NDVI&startDate=A2026257&endDate=A2026305&kmAboveBelow=0&kmLeftRight=0" ;
+    prov:generatedAtTime "2026-12-07T21:11:05+05:30"^^xsd:dateTime .
+
+hd:SRC_BHULEKH_800 a ho:Source ;
+    rdfs:label "UP Bhulekh khatauni extract, khasra 800 (main table)" ;
+    rdfs:comment "raw file: data/raw/bhulekh/khatauni_118661_khasra800_table.json; method: Manual capture in a web browser; innerText of the first khatauni table (div#pdfContent table.pdf-table[0], first tbody row) extracted cell-by-cell with JavaScript and copied verbatim. Mutation/order sections of the page were not captured for this khasra (see khasra 798 HTML for a full-page capture)." ;
+    prov:atLocation "https://upbhulekh.gov.in/#/udran_khatauni" ;
+    prov:generatedAtTime "2026-12-07T20:42:00+05:30"^^xsd:dateTime .
+
+hd:SRC_BHULEKH_798 a ho:Source ;
+    rdfs:label "UP Bhulekh khatauni extract, khasra 798" ;
+    rdfs:comment "raw file: data/raw/bhulekh/khatauni_118661_khasra798_hi.html; method: manual capture of the rendered page in a web browser; see README" ;
+    prov:atLocation "https://upbhulekh.gov.in/#/udran_khatauni" ;
+    prov:generatedAtTime "2026-12-07T20:34:36+05:30"^^xsd:dateTime .
+
+hd:SRC_OSM a ho:Source ;
+    rdfs:label "OpenStreetMap via Overpass API (5 km radius)" ;
+    rdfs:comment "raw file: data/raw/osm/overpass_mataur_5km.json; method: HTTP POST Overpass QL" ;
+    prov:atLocation "https://overpass-api.de/api/interpreter" ;
+    prov:generatedAtTime "2026-12-07T21:12:06+05:30"^^xsd:dateTime .
+
+hd:SRC_POWER_OCT a ho:Source ;
+    rdfs:label "NASA POWER daily point API (power_daily_20261001_20261031)" ;
+    rdfs:comment "raw file: data/raw/nasa_power/power_daily_20261001_20261031.json; method: HTTP GET NASA POWER API" ;
+    prov:atLocation "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,PRECTOTCORR,ALLSKY_SFC_SW_DWN&community=AG&longitude=77.7162&latitude=29.1378&start=20261001&end=20261031&format=JSON" ;
+    prov:generatedAtTime "2026-12-07T21:10:54+05:30"^^xsd:dateTime .
+
+hd:SRC_POWER_NOV_DEC a ho:Source ;
+    rdfs:label "NASA POWER daily point API (power_daily_20261101_20261206)" ;
+    rdfs:comment "raw file: data/raw/nasa_power/power_daily_20261101_20261206.json; method: HTTP GET NASA POWER API" ;
+    prov:atLocation "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,PRECTOTCORR,ALLSKY_SFC_SW_DWN&community=AG&longitude=77.7162&latitude=29.1378&start=20261101&end=20261206&format=JSON" ;
+    prov:generatedAtTime "2026-12-07T21:10:55+05:30"^^xsd:dateTime .
+

@@ -1,0 +1,131 @@
+entity_table,entity_id,field,source_id,original_value,normalized_value,rule_id,confidence
+parcel,P_118661_798,geom,SRC_BHUNAKSHA,"{""miny"": 3227910.8338441574, ""minx"": 179996.1350088003, ""maxy"": 3227937.7940220055, ""maxx"": 180027.67547068227, ""id"": ""hw9griQZShOIXm1L0veevw"", ""kide"": ""798""}","ST_MakeEnvelope(minx,miny,maxx,maxy,32644) -> EPSG:4326",R-GEOM-BBOX,verified
+parcel,P_118661_798,khasra_no,SRC_BHULEKH_798,798,798,R-WS,verified
+parcel,P_118661_798,gata_code,SRC_BHULEKH_798,798 (1186610798000012) कृपया उक्त खसरे की प्रस्थिति (भूखंड (गाटा) के वाद ग्रस्त /विक्रय /भू-नक्शा /नामांतरण बही ) हेतु खसरा संख्या पर क्लिक करें।,1186610798000012,R-ID,verified
+parcel,P_118661_798,khata_no,SRC_BHULEKH_798,00155,155,R-ID,verified
+parcel,P_118661_798,area_ha,SRC_BHULEKH_798,0.025000 हे०,0.025,R-AREA,verified
+parcel,P_118661_798,land_category_code,SRC_BHULEKH_798,श्रेणी : 1-क/भूमि जो संक्रमणीय भूमिधरों केअधिकार में हो।,1-क,R-WS,verified
+parcel,P_118661_798,land_revenue_rs,SRC_BHULEKH_798,0.64,0.64,R-WS,verified
+parcel,P_118661_798,khata_old,SRC_BHULEKH_798,खाता सं0 158 (नया खाता सं0 155),158,R-ID,verified
+owner,O_9c2c3ce3,name_core,SRC_BHULEKH_798,1) अंकित चौहान / ब्रजभूषण / नि.ग्राम,अंकित चौहान,R-WS,verified
+owner,O_9c2c3ce3,name_latin,SRC_BHULEKH_798,अंकित चौहान,Ankit Chauhan,R-SCRIPT,estimated
+owner,O_9c2c3ce3,address_norm,SRC_BHULEKH_798,नि.ग्राम,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_798|O_9c2c3ce3,share,SRC_BHULEKH_798,4/250,0.01600000,R-SHARE,verified
+owner,O_ed297a7f,name_core,SRC_BHULEKH_798,2) अजीत सिंह / सरदार सिंह / नि. ग्राम,अजीत सिंह,R-WS,verified
+owner,O_ed297a7f,name_latin,SRC_BHULEKH_798,अजीत सिंह,Ajeet Singh,R-SCRIPT,estimated
+owner,O_ed297a7f,address_norm,SRC_BHULEKH_798,नि. ग्राम,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_798|O_ed297a7f,share,SRC_BHULEKH_798,21/250,0.08400000,R-SHARE,verified
+owner,O_291a60e3,name_core,SRC_BHULEKH_798,3) अवंतिका नाबा0 आयु 8 वर्ष / संदीप चौहान सं0 श्रीमति अनुराधा चौहान माता स्वंय / मटौर,अवंतिका,R-WS,verified
+owner,O_291a60e3,name_latin,SRC_BHULEKH_798,अवंतिका,Avantika,R-SCRIPT,estimated
+owner,O_291a60e3,address_norm,SRC_BHULEKH_798,मटौर,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_798|O_291a60e3,share,SRC_BHULEKH_798,2/250,0.00800000,R-SHARE,verified
+owner,O_09e2306a,name_core,SRC_BHULEKH_798,4) चौहल सिंह / चरन सिंह / ग्रामवासी,चौहल सिंह,R-WS,verified
+owner,O_09e2306a,name_latin,SRC_BHULEKH_798,चौहल सिंह,Chauhal Singh,R-SCRIPT,estimated
+owner,O_09e2306a,address_norm,SRC_BHULEKH_798,ग्रामवासी,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_798|O_09e2306a,share,SRC_BHULEKH_798,42/250,0.16800000,R-SHARE,verified
+owner,O_47b8a089,name_core,SRC_BHULEKH_798,5) जबर सिहं / राजेन्द्रपाल / ग्रामवासी,जबर सिहं,R-WS,verified
+owner,O_47b8a089,name_latin,SRC_BHULEKH_798,जबर सिहं,Jabar Singh,R-SCRIPT,estimated
+owner,O_47b8a089,address_norm,SRC_BHULEKH_798,ग्रामवासी,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_798|O_47b8a089,share,SRC_BHULEKH_798,21/250,0.08400000,R-SHARE,verified
+owner,O_5efaac29,name_core,SRC_BHULEKH_798,6) दीपाक्षी चौहान / पुत्री ब्रजभूषण / नि.ग्राम,दीपाक्षी चौहान,R-WS,verified
+owner,O_5efaac29,name_latin,SRC_BHULEKH_798,दीपाक्षी चौहान,Deepakshi Chauhan,R-SCRIPT,estimated
+owner,O_5efaac29,address_norm,SRC_BHULEKH_798,नि.ग्राम,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_798|O_5efaac29,share,SRC_BHULEKH_798,3/250,0.01200000,R-SHARE,verified
+owner,O_4cac8fdd,name_core,SRC_BHULEKH_798,7) पुष्पेन्दर / राजेन्द्रपाल / ग्रामवासी,पुष्पेन्दर,R-WS,verified
+owner,O_4cac8fdd,name_latin,SRC_BHULEKH_798,पुष्पेन्दर,Pushpendar,R-SCRIPT,estimated
+owner,O_4cac8fdd,address_norm,SRC_BHULEKH_798,ग्रामवासी,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_798|O_4cac8fdd,share,SRC_BHULEKH_798,20/250,0.08000000,R-SHARE,verified
+owner,O_e341255b,name_core,SRC_BHULEKH_798,8) भूप सिहं / सलेकचन्द / ग्रामवासी,भूप सिहं,R-WS,verified
+owner,O_e341255b,name_latin,SRC_BHULEKH_798,भूप सिहं,Bhoop Singh,R-SCRIPT,estimated
+owner,O_e341255b,address_norm,SRC_BHULEKH_798,ग्रामवासी,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_798|O_e341255b,share,SRC_BHULEKH_798,10/250,0.04000000,R-SHARE,verified
+owner,O_606fd50c,name_core,SRC_BHULEKH_798,9) रण सिहं / सलेकचन्द / ग्रामवासी,रण सिहं,R-WS,verified
+owner,O_606fd50c,name_latin,SRC_BHULEKH_798,रण सिहं,Ran Singh,R-SCRIPT,estimated
+owner,O_606fd50c,address_norm,SRC_BHULEKH_798,ग्रामवासी,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_798|O_606fd50c,share,SRC_BHULEKH_798,10/250,0.04000000,R-SHARE,verified
+owner,O_16acd4c7,name_core,SRC_BHULEKH_798,10) राजीव कुमार / सरदार सिंह / नि. ग्राम,राजीव कुमार,R-WS,verified
+owner,O_16acd4c7,name_latin,SRC_BHULEKH_798,राजीव कुमार,Rajeev Kumar,R-SCRIPT,estimated
+owner,O_16acd4c7,address_norm,SRC_BHULEKH_798,नि. ग्राम,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_798|O_16acd4c7,share,SRC_BHULEKH_798,21/250,0.08400000,R-SHARE,verified
+owner,O_91600b00,name_core,SRC_BHULEKH_798,11) विरेन्द्र कुमार चौहान / सुखवीरसिंह / नि.ग्राम,विरेन्द्र कुमार चौहान,R-WS,verified
+owner,O_91600b00,name_latin,SRC_BHULEKH_798,विरेन्द्र कुमार चौहान,Virendra Kumar Chauhan,R-SCRIPT,estimated
+owner,O_91600b00,address_norm,SRC_BHULEKH_798,नि.ग्राम,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_798|O_91600b00,share,SRC_BHULEKH_798,62/250,0.24800000,R-SHARE,verified
+owner,O_a78ec70b,name_core,SRC_BHULEKH_798,12) वेदांत नाबा0 आयु 5 वर्ष / संदीप चौहान सं0 श्रीमति अनुराधा चौहान माता स्वंय / मटौर,वेदांत,R-WS,verified
+owner,O_a78ec70b,name_latin,SRC_BHULEKH_798,वेदांत,Vedant,R-SCRIPT,estimated
+owner,O_a78ec70b,address_norm,SRC_BHULEKH_798,मटौर,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_798|O_a78ec70b,share,SRC_BHULEKH_798,2/250,0.00800000,R-SHARE,verified
+owner,O_6aa42057,name_core,SRC_BHULEKH_798,13) श्रीमति अनुराधा चौहान / संदीप चौहान / मटौर,अनुराधा चौहान,R-WS,verified
+owner,O_6aa42057,name_latin,SRC_BHULEKH_798,अनुराधा चौहान,Anuradha Chauhan,R-SCRIPT,estimated
+owner,O_6aa42057,address_norm,SRC_BHULEKH_798,मटौर,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_798|O_6aa42057,share,SRC_BHULEKH_798,2/250,0.00800000,R-SHARE,verified
+owner,O_11b22766,name_core,SRC_BHULEKH_798,14) श्रीमति ब्रजबाला / ब्रजभूषण / नि.ग्राम,ब्रजबाला,R-WS,verified
+owner,O_11b22766,name_latin,SRC_BHULEKH_798,ब्रजबाला,Brajbala,R-SCRIPT,estimated
+owner,O_11b22766,address_norm,SRC_BHULEKH_798,नि.ग्राम,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_798|O_11b22766,share,SRC_BHULEKH_798,4/250,0.01600000,R-SHARE,verified
+owner,O_d00c915a,name_core,SRC_BHULEKH_798,15) श्रीमति शान्ति देवी / सरदार सिंह / नि.ग्राम,शान्ति देवी,R-WS,verified
+owner,O_d00c915a,name_latin,SRC_BHULEKH_798,शान्ति देवी,Shanti Devi,R-SCRIPT,estimated
+owner,O_d00c915a,address_norm,SRC_BHULEKH_798,नि.ग्राम,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_798|O_d00c915a,share,SRC_BHULEKH_798,21/250,0.08400000,R-SHARE,verified
+owner,O_f6d97654,name_core,SRC_BHULEKH_798,16) संजीव चौहान / धर्मपाल / मटौर,संजीव चौहान,R-WS,verified
+owner,O_f6d97654,name_latin,SRC_BHULEKH_798,संजीव चौहान,Sanjeev Chauhan,R-SCRIPT,estimated
+owner,O_f6d97654,address_norm,SRC_BHULEKH_798,मटौर,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_798|O_f6d97654,share,SRC_BHULEKH_798,5/250,0.02000000,R-SHARE,verified
+parcel,P_118661_800,geom,SRC_BHUNAKSHA,"{""miny"": 3227885.554286279, ""minx"": 179954.5779731957, ""maxy"": 3227934.7758350503, ""maxx"": 180002.7689492841, ""id"": ""KRvj9C7ETUa-_lrIxxu8Bw"", ""kide"": ""800""}","ST_MakeEnvelope(minx,miny,maxx,maxy,32644) -> EPSG:4326",R-GEOM-BBOX,verified
+parcel,P_118661_800,khasra_no,SRC_BHULEKH_800,800,800,R-WS,verified
+parcel,P_118661_800,gata_code,SRC_BHULEKH_800,800 (1186610800000012),1186610800000012,R-ID,verified
+parcel,P_118661_800,khata_no,SRC_BHULEKH_800,00155,155,R-ID,verified
+parcel,P_118661_800,area_ha,SRC_BHULEKH_800,0.127000 हे०,0.127,R-AREA,verified
+parcel,P_118661_800,land_category_code,SRC_BHULEKH_800,श्रेणी : 1-क/भूमि जो संक्रमणीय भूमिधरों केअधिकार में हो।,1-क,R-WS,verified
+parcel,P_118661_800,land_revenue_rs,SRC_BHULEKH_800,3.20,3.2,R-WS,verified
+parcel,P_118661_800,khata_old,SRC_BHULEKH_798,खाता सं0 158 (नया खाता सं0 155),158,R-ID,verified
+parcel_owner,P_118661_800|O_9c2c3ce3,share,SRC_BHULEKH_800,17/1270,0.01338583,R-SHARE,verified
+parcel_owner,P_118661_800|O_ed297a7f,share,SRC_BHULEKH_800,106/1270,0.08346457,R-SHARE,verified
+parcel_owner,P_118661_800|O_291a60e3,share,SRC_BHULEKH_800,9/1270,0.00708661,R-SHARE,verified
+parcel_owner,P_118661_800|O_09e2306a,share,SRC_BHULEKH_800,212/1270,0.16692913,R-SHARE,verified
+parcel_owner,P_118661_800|O_47b8a089,share,SRC_BHULEKH_800,106/1270,0.08346457,R-SHARE,verified
+parcel_owner,P_118661_800|O_5efaac29,share,SRC_BHULEKH_800,18/1270,0.01417323,R-SHARE,verified
+parcel_owner,P_118661_800|O_4cac8fdd,share,SRC_BHULEKH_800,106/1270,0.08346457,R-SHARE,verified
+owner,O_dc1cbe49,name_core,SRC_BHULEKH_800,8) पूजा / संजीव चौहान / मटौर,पूजा,R-WS,verified
+owner,O_dc1cbe49,name_latin,SRC_BHULEKH_800,पूजा,Pooja,R-SCRIPT,estimated
+owner,O_dc1cbe49,address_norm,SRC_BHULEKH_800,मटौर,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_800|O_dc1cbe49,share,SRC_BHULEKH_800,9/1270,0.00708661,R-SHARE,verified
+owner,O_e341255b,dedup,SRC_BHULEKH_800,9) भूप सिहं / सलेकचन्द / ग्रामवासी,O_e341255b,R-DUP,verified
+parcel_owner,P_118661_800|O_e341255b,share,SRC_BHULEKH_800,52/1270,0.04094488,R-SHARE,verified
+owner,O_606fd50c,dedup,SRC_BHULEKH_800,10) रण सिहं / सलेकचन्द / ग्रामवासी,O_606fd50c,R-DUP,verified
+parcel_owner,P_118661_800|O_606fd50c,share,SRC_BHULEKH_800,53/1270,0.04173228,R-SHARE,verified
+owner,O_16acd4c7,dedup,SRC_BHULEKH_800,11) राजीव कुमार / सरदार सिंह / नि. ग्राम,O_16acd4c7,R-DUP,verified
+parcel_owner,P_118661_800|O_16acd4c7,share,SRC_BHULEKH_800,106/1270,0.08346457,R-SHARE,verified
+owner,O_91600b00,dedup,SRC_BHULEKH_800,12) विरेन्द्र कुमार चौहान / सुखवीरसिंह / नि.ग्राम,O_91600b00,R-DUP,verified
+parcel_owner,P_118661_800|O_91600b00,share,SRC_BHULEKH_800,317/1270,0.24960630,R-SHARE,verified
+owner,O_a78ec70b,dedup,SRC_BHULEKH_800,13) वेदांत नाबा0 आयु 5 वर्ष / संदीप चौहान सं0 श्रीमति अनुराधा चौहान माता स्वंय / मटौर,O_a78ec70b,R-DUP,verified
+parcel_owner,P_118661_800|O_a78ec70b,share,SRC_BHULEKH_800,9/1270,0.00708661,R-SHARE,verified
+owner,O_5ea041fe,name_core,SRC_BHULEKH_800,14) शिवाली ना0बा0 पुत्री संजीव चौहान / श्रीमती पूजा माता स्वयं / मटौर,शिवाली,R-WS,verified
+owner,O_5ea041fe,name_latin,SRC_BHULEKH_800,शिवाली,Shivali,R-SCRIPT,estimated
+owner,O_5ea041fe,address_norm,SRC_BHULEKH_800,मटौर,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_800|O_5ea041fe,share,SRC_BHULEKH_800,8/1270,0.00629921,R-SHARE,verified
+owner,O_6aa42057,dedup,SRC_BHULEKH_800,15) श्रीमति अनुराधा चौहान / संदीप चौहान / मटौर,O_6aa42057,R-DUP,verified
+parcel_owner,P_118661_800|O_6aa42057,share,SRC_BHULEKH_800,9/1270,0.00708661,R-SHARE,verified
+owner,O_11b22766,dedup,SRC_BHULEKH_800,16) श्रीमति ब्रजबाला / ब्रजभूषण / नि.ग्राम,O_11b22766,R-DUP,verified
+parcel_owner,P_118661_800|O_11b22766,share,SRC_BHULEKH_800,18/1270,0.01417323,R-SHARE,verified
+owner,O_dd815eb6,name_core,SRC_BHULEKH_800,17) श्रीमति शान्ति / स्व0सरदार सिंह / नि. ग्राम,शान्ति,R-WS,verified
+owner,O_dd815eb6,name_latin,SRC_BHULEKH_800,शान्ति,Shanti,R-SCRIPT,estimated
+owner,O_dd815eb6,address_norm,SRC_BHULEKH_800,नि. ग्राम,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_800|O_dd815eb6,share,SRC_BHULEKH_800,106/1270,0.08346457,R-SHARE,verified
+owner,O_53a7979f,name_core,SRC_BHULEKH_800,18) हर्षित ना0बा0 पुत्र संजीव चौहान / श्रीमती पूजा माता स्वयं / मटौर,हर्षित,R-WS,verified
+owner,O_53a7979f,name_latin,SRC_BHULEKH_800,हर्षित,Harshit,R-SCRIPT,estimated
+owner,O_53a7979f,address_norm,SRC_BHULEKH_800,मटौर,Mataur (resident),R-ADDR,estimated
+parcel_owner,P_118661_800|O_53a7979f,share,SRC_BHULEKH_800,9/1270,0.00708661,R-SHARE,verified
+parcel,P_118661_992mi,area_ha,SRC_BHULEKH_KHATA155,,,NOT-CAPTURED,unknown
+admin_unit,state:09,code,SRC_BRIEF,09,09,R-ID,asserted_by_brief
+admin_unit,state:09,name,SRC_BRIEF,उत्तर प्रदेश,Uttar Pradesh,R-SCRIPT,verified
+admin_unit,district:138,code,SRC_GEODASHBOARD,138,138,R-ID,verified
+admin_unit,district:138,name,SRC_BHULEKH_798,मेरठ,Meerut,R-SCRIPT,verified
+admin_unit,tehsil:00732,code,SRC_GEODASHBOARD,00732,00732,R-ID,verified
+admin_unit,tehsil:00732,name,SRC_BHULEKH_798,सरधना,Sardhana,R-SCRIPT,verified
+admin_unit,village:118661,code,SRC_GEODASHBOARD,118661,118661,R-ID,verified
+admin_unit,village:118661,name,SRC_BHULEKH_798,मटौर,Mataur,R-SCRIPT,verified
+admin_unit,village:118656,code,SRC_GEODASHBOARD,118656,118656,R-ID,verified
+admin_unit,village:118656,name,SRC_BHULEKH_KHATA155,नंगली मजरा मटौर,Nangli Majra Mataur,R-SCRIPT,verified
+admin_unit,village:118661,census_area_ha,SRC_BRIEF,489.94,489.94,AS-GIVEN,asserted_by_brief
+admin_unit,village:118661,centroid,SRC_BRIEF,"29.137756,77.71622","29.137756,77.71622",AS-GIVEN,asserted_by_brief

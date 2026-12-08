@@ -1,0 +1,20 @@
+# Q6. Relationship graph for the selected parcel (SPARQL over ontology/heuro.ttl + ontology/kg.ttl).
+PREFIX ho:   <https://example.org/heuro/ontology#>
+PREFIX hd:   <https://example.org/heuro/id/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?predicate ?object ?objectLabel ?detail
+WHERE {
+  hd:P_118661_798 ?p ?object .
+  FILTER (?p IN (ho:ownedBy, ho:locatedIn, ho:hasKhasra, ho:recordedInKhata, ho:near,
+                 ho:hasClimateObservation, ho:observedIn, ho:hasMutation, ho:areaHectares))
+  BIND (REPLACE(STR(?p), "^.*#", "") AS ?predicate)
+  OPTIONAL { ?object rdfs:label ?l . FILTER (lang(?l) IN ("hi-Latn", "en", "")) }
+  OPTIONAL { ?object ho:toAsset ?a . ?a rdfs:label ?al . ?object ho:distanceMetres ?d }
+  OPTIONAL { ?object ho:value ?v }
+  OPTIONAL { ?object ho:ndvi ?ndvi }
+  OPTIONAL { ?object ho:meanTempC ?t }
+  BIND (COALESCE(?al, ?l) AS ?objectLabel)
+  BIND (COALESCE(CONCAT(STR(?d), " m"), CONCAT(STR(?v), " ha"), CONCAT("NDVI ", STR(?ndvi)),
+                 CONCAT("mean T ", STR(?t), " °C"), "") AS ?detail)
+}
+ORDER BY ?predicate ?objectLabel

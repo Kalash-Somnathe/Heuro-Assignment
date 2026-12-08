@@ -1,0 +1,114 @@
+@prefix ho:   <https://example.org/heuro/ontology#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix geo:  <http://www.opengis.net/ont/geosparql#> .
+
+<https://example.org/heuro/ontology> a owl:Ontology ;
+    rdfs:label "Heuro land / infrastructure / climate ontology (Mataur study area)"@en ;
+    rdfs:comment "Schema for the Heuro Data Normalization & Knowledge Graph Challenge. Instances live in kg.ttl. Provenance uses W3C PROV-O; geometry literals use GeoSPARQL WKT."@en ;
+    owl:versionInfo "1.0 (2026-12-07)" .
+
+# ------------------------------------------------------------------ classes
+ho:AdministrativeUnit a owl:Class ; rdfs:label "Administrative unit"@en .
+ho:State    a owl:Class ; rdfs:subClassOf ho:AdministrativeUnit ; rdfs:label "State"@en .
+ho:District a owl:Class ; rdfs:subClassOf ho:AdministrativeUnit ; rdfs:label "District (जनपद)"@en .
+ho:Tehsil   a owl:Class ; rdfs:subClassOf ho:AdministrativeUnit ; rdfs:label "Tehsil (तहसील)"@en .
+ho:Village  a owl:Class ; rdfs:subClassOf ho:AdministrativeUnit ; rdfs:label "Village (ग्राम)"@en .
+
+ho:Parcel a owl:Class ; rdfs:label "Parcel"@en ;
+    rdfs:comment "One khasra/gata entry exactly as recorded in the khatauni (a part-plot 'मि' is its own parcel)."@en .
+ho:Khasra a owl:Class ; rdfs:label "Khasra / Gata number"@en ;
+    rdfs:comment "The plot identifier within a village (khasra no. + Bhulekh unique gata code)."@en .
+ho:Khata a owl:Class ; rdfs:label "Khata (holding account)"@en ;
+    rdfs:comment "Account in the record of rights that groups parcels held by the same set of co-owners."@en .
+ho:Owner a owl:Class ; rdfs:label "Owner (खातेदार)"@en .
+ho:Ownership a owl:Class ; rdfs:label "Ownership share"@en ;
+    rdfs:comment "Reified Parcel–Owner link carrying the recorded fractional share and share area."@en .
+ho:MutationOrder a owl:Class ; rdfs:label "Mutation / revenue order"@en .
+
+ho:Infrastructure a owl:Class ; rdfs:label "Infrastructure asset"@en .
+ho:Road           a owl:Class ; rdfs:subClassOf ho:Infrastructure ; rdfs:label "Road"@en .
+ho:RailwayLine    a owl:Class ; rdfs:subClassOf ho:Infrastructure ; rdfs:label "Railway line"@en .
+ho:RailwayStation a owl:Class ; rdfs:subClassOf ho:Infrastructure ; rdfs:label "Railway station"@en .
+ho:WaterBody      a owl:Class ; rdfs:subClassOf ho:Infrastructure ; rdfs:label "Water body"@en .
+ho:Canal          a owl:Class ; rdfs:subClassOf ho:WaterBody ; rdfs:label "Canal"@en .
+ho:Drain          a owl:Class ; rdfs:subClassOf ho:WaterBody ; rdfs:label "Drain / ditch"@en .
+ho:River          a owl:Class ; rdfs:subClassOf ho:WaterBody ; rdfs:label "River"@en .
+ho:Settlement     a owl:Class ; rdfs:subClassOf ho:Infrastructure ; rdfs:label "Settlement / town"@en .
+
+ho:Proximity a owl:Class ; rdfs:label "Proximity"@en ;
+    rdfs:comment "Reified 'near' relation carrying the distance and how it was computed."@en .
+ho:Observation a owl:Class ; rdfs:label "Observation"@en .
+ho:ClimateObservation   a owl:Class ; rdfs:subClassOf ho:Observation ; rdfs:label "Climate observation (NASA POWER, monthly)"@en .
+ho:DailyClimateValue    a owl:Class ; rdfs:subClassOf ho:Observation ; rdfs:label "Daily climate value"@en .
+ho:SatelliteObservation a owl:Class ; rdfs:subClassOf ho:Observation ; rdfs:label "Satellite observation (MODIS NDVI / GIBS image)"@en .
+ho:Measurement a owl:Class ; rdfs:label "Measurement"@en ;
+    rdfs:comment "A value with unit, confidence and provenance (used for values whose origin must be traceable)."@en .
+ho:Source a owl:Class ; rdfs:subClassOf prov:Entity ; rdfs:label "Data source"@en .
+
+# ------------------------------------------------------------------ object properties
+ho:locatedIn a owl:ObjectProperty, owl:TransitiveProperty ; rdfs:label "located in"@en ;
+    rdfs:range ho:AdministrativeUnit .
+ho:hasKhasra a owl:ObjectProperty ; rdfs:domain ho:Parcel ; rdfs:range ho:Khasra ; rdfs:label "has khasra"@en .
+ho:recordedInKhata a owl:ObjectProperty ; rdfs:domain ho:Parcel ; rdfs:range ho:Khata ; rdfs:label "recorded in khata"@en .
+ho:ownedBy a owl:ObjectProperty ; rdfs:domain ho:Parcel ; rdfs:range ho:Owner ; rdfs:label "owned by"@en .
+ho:hasOwnership a owl:ObjectProperty ; rdfs:domain ho:Parcel ; rdfs:range ho:Ownership .
+ho:owner a owl:ObjectProperty ; rdfs:domain ho:Ownership ; rdfs:range ho:Owner .
+ho:possibleSameAs a owl:ObjectProperty, owl:SymmetricProperty ; rdfs:domain ho:Owner ; rdfs:range ho:Owner ;
+    rdfs:comment "Flagged probable duplicate (R-DUP); deliberately weaker than owl:sameAs."@en .
+ho:hasMutation a owl:ObjectProperty ; rdfs:domain ho:Parcel ; rdfs:range ho:MutationOrder .
+ho:near a owl:ObjectProperty ; rdfs:domain ho:Parcel ; rdfs:range ho:Proximity ; rdfs:label "near"@en .
+ho:toAsset a owl:ObjectProperty ; rdfs:domain ho:Proximity ; rdfs:range ho:Infrastructure .
+ho:hasClimateObservation a owl:ObjectProperty ; rdfs:domain ho:Parcel ; rdfs:range ho:ClimateObservation .
+ho:hasDailyValue a owl:ObjectProperty ; rdfs:domain ho:ClimateObservation ; rdfs:range ho:DailyClimateValue .
+ho:observedIn a owl:ObjectProperty ; rdfs:domain ho:Parcel ; rdfs:range ho:SatelliteObservation .
+ho:areaHectares a owl:ObjectProperty ; rdfs:domain ho:Parcel ; rdfs:range ho:Measurement .
+
+# ------------------------------------------------------------------ datatype properties
+ho:code a owl:DatatypeProperty ; rdfs:comment "Official code (LGD / Census / Bhulekh) kept as text."@en .
+ho:khasraNumber a owl:DatatypeProperty ; rdfs:domain ho:Khasra .
+ho:gataUniqueCode a owl:DatatypeProperty ; rdfs:domain ho:Khasra .
+ho:isPartPlot a owl:DatatypeProperty ; rdfs:range xsd:boolean .
+ho:khataNumber a owl:DatatypeProperty ; rdfs:domain ho:Khata .
+ho:formerKhataNumber a owl:DatatypeProperty ; rdfs:domain ho:Khata .
+ho:landCategory a owl:DatatypeProperty .
+ho:geometryQuality a owl:DatatypeProperty ;
+    rdfs:comment "verified_polygon | estimated_village_centroid | unknown"@en .
+ho:uncertaintyMetres a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+ho:share a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+ho:shareFraction a owl:DatatypeProperty .
+ho:shareAreaHectares a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+ho:isMinor a owl:DatatypeProperty ; rdfs:range xsd:boolean .
+ho:relationName a owl:DatatypeProperty .
+ho:ownerType a owl:DatatypeProperty .
+ho:ref a owl:DatatypeProperty ; rdfs:comment "Canonical designation, e.g. NH-334 or station code DRLA."@en .
+ho:alias a owl:DatatypeProperty .
+ho:distanceMetres a owl:DatatypeProperty ; rdfs:domain ho:Proximity ; rdfs:range xsd:decimal .
+ho:distanceMethod a owl:DatatypeProperty ; rdfs:domain ho:Proximity .
+ho:value a owl:DatatypeProperty ; rdfs:domain ho:Measurement .
+ho:unit a owl:DatatypeProperty ; rdfs:domain ho:Measurement .
+ho:originalValue a owl:DatatypeProperty .
+ho:normalizationRule a owl:DatatypeProperty .
+ho:confidence a owl:DatatypeProperty ; rdfs:comment "verified | estimated | unknown | asserted_by_brief"@en .
+ho:periodStart a owl:DatatypeProperty ; rdfs:range xsd:date .
+ho:periodEnd a owl:DatatypeProperty ; rdfs:range xsd:date .
+ho:observationDate a owl:DatatypeProperty ; rdfs:range xsd:date .
+ho:meanTempC a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+ho:totalPrecipMm a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+ho:meanSolarKwhM2 a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+ho:tempC a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+ho:precipMm a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+ho:solarKwhM2 a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+ho:validDays a owl:DatatypeProperty ; rdfs:range xsd:integer .
+ho:fillDays a owl:DatatypeProperty ; rdfs:range xsd:integer ;
+    rdfs:comment "Days where NASA returned the -999 fill value for T2M (converted to null)."@en .
+ho:precipFillDays a owl:DatatypeProperty ; rdfs:range xsd:integer ;
+    rdfs:comment "Days where NASA returned -999 for PRECTOTCORR."@en .
+ho:solarFillDays a owl:DatatypeProperty ; rdfs:range xsd:integer ;
+    rdfs:comment "Days where NASA returned -999 for ALLSKY_SFC_SW_DWN."@en .
+ho:ndvi a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+ho:product a owl:DatatypeProperty .
+ho:imageUrl a owl:DatatypeProperty ; rdfs:range xsd:anyURI .

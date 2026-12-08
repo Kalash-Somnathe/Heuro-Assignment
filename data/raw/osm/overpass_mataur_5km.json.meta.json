@@ -1,0 +1,8 @@
+{
+  "url": "https://overpass-api.de/api/interpreter",
+  "access_utc": "2026-12-07T15:42:06Z",
+  "sha256": "bc7afdf06d5152989b20c0b320c79d218eddb165657332548be61b5c0024944b",
+  "bytes": 82693,
+  "method": "HTTP POST Overpass QL",
+  "query": "[out:json][timeout:120];\n(\n  way(around:5000,29.137756,77.71622)[highway~\"^(motorway|trunk|primary|secondary)$\"];\n  way(around:5000,29.137756,77.71622)[railway~\"^(rail)$\"];\n  node(around:5000,29.137756,77.71622)[railway~\"^(station|halt)$\"];\n  way(around:5000,29.137756,77.71622)[waterway~\"^(canal|drain|ditch|river)$\"];\n  node(around:5000,29.137756,77.71622)[place];\n);\nout geom tags;"
+}
